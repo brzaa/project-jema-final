@@ -1,5 +1,5 @@
 import { Canvas, useFrame } from "@react-three/fiber";
-import { Environment, OrbitControls, ContactShadows, Text, Html } from "@react-three/drei";
+import { OrbitControls, ContactShadows, Text, Html } from "@react-three/drei";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import { Cake } from "./models/Cake";
